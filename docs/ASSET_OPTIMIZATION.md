@@ -1,0 +1,4 @@
+# Asset optimization
+Original photography remains untouched. Current referenced raster assets: dmd.PNG (2250525 bytes), NouvelleDental (3)-min.jpg (1786225 bytes), NouvelleDental (4)-min.jpg (1576885 bytes). Total 5613915 bytes. Target combined optimized variants below 600 KB subject to visual quality.
+Generate WebP widths 480, 768, 1200 without upscaling, preserve orientation, strip unnecessary metadata, compare visually, add intrinsic dimensions and srcset/sizes. Keep hero eager and fetchpriority high; below-fold photos lazy. Do not replace originals. Binary processing is pending access to original image bytes.
+Brand assets: transparent tooth, white tooth, horizontal SVG with live font text (not outlined, font-dependent), existing favicon SVG. Final visual approval and raster favicon/Apple touch exports pending. No patient imagery without practice authorization.
