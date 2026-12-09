@@ -1,0 +1,9 @@
+{
+  "name": "lilydmd-nouvelle",
+  "compatibility_date": "2026-12-09",
+  "assets": {
+    "directory": "./preview-dist"
+  },
+  "workers_dev": true,
+  "preview_urls": false
+}
