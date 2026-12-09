@@ -10,6 +10,11 @@ for page in pages:
     html = (root / page).read_text(encoding="utf-8")
     if "noindex,nofollow" not in html or 'id="demo-submit"' not in html:
         raise SystemExit("Preview safeguards missing: " + page)
+    for srcset in re.findall(r'srcset="([^"]+)"', html):
+        for candidate in srcset.split(","):
+            ref = candidate.strip().split()[0]
+            if ref.startswith("images/"):
+                assets.add(unquote(ref))
     for ref in re.findall(r'(?:src|href)="([^"]+)"', html):
         if ref.startswith("images/"):
             assets.add(unquote(ref))
