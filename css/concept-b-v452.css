@@ -1,0 +1,14 @@
+/* B4.5.2 optical typography and consolidated footer */
+html[lang=ko] h1{font-size:clamp(32px,4vw,48px);line-height:1.25;font-weight:500}
+html[lang=ko] h2{font-size:clamp(26px,3vw,34px);line-height:1.35}
+html[lang=ko] h3,html[lang=ko] .tile h3{font-size:21px;line-height:1.4}
+html[lang=ko] body{line-height:1.7}
+footer#contact{background:var(--navy);color:white;padding:40px 0}
+.footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+footer#contact h2,footer#contact h3{color:white;font-size:24px;margin:0 0 12px}
+footer#contact p{margin:0 0 8px;font-size:14px;line-height:1.6}
+footer#contact a{color:white;text-decoration:underline;text-underline-offset:3px}
+footer#contact .footer-link{display:inline-flex;align-items:center;min-height:44px;margin-right:16px}
+.footer-bottom{border-top:1px solid #ffffff35;margin-top:24px;padding-top:16px}
+.footer-bottom p{color:#dce5ed}
+@media(max-width:800px){html[lang=ko] .hero h1{font-size:clamp(29px,8vw,32px)}html[lang=ko] h2{font-size:clamp(25px,6.5vw,28px)}.footer-grid{grid-template-columns:1fr;gap:24px}footer#contact{padding:32px 0}}
