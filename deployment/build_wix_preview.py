@@ -4,7 +4,7 @@ import shutil
 from urllib.parse import unquote
 root = Path(__file__).resolve().parents[1]
 out = root / "wix-preview-dist"
-pages = ["concept-b-v466.html", "concept-b-v466-ko.html"]
+pages = ["concept-b-v467.html", "concept-b-v467-ko.html"]
 assets = {"images/socialShare.png"}
 for page in pages:
     html = (root / page).read_text(encoding="utf-8")
@@ -30,5 +30,5 @@ for name in sorted(assets | set(pages)):
     dest.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(root / name, dest)
 shutil.copy2(out / pages[0], out / "index.html")
-shutil.make_archive(str(root / "nouvelle-wix-b466"), "zip", out)
+shutil.make_archive(str(root / "nouvelle-wix-b467"), "zip", out)
 print("Wix preview ZIP prepared; no production submission enabled.")
