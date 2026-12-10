@@ -1,0 +1,83 @@
+# Removed from candidate (original ZIP retained)
+
+- concept-b-brand.html
+- concept-b-v3.html
+- concept-b-v4-ko.html
+- concept-b-v4.html
+- concept-b-v41-ko.html
+- concept-b-v41.html
+- concept-b-v42-ko.html
+- concept-b-v42.html
+- concept-b-v43-ko.html
+- concept-b-v43.html
+- concept-b-v431-ko.html
+- concept-b-v431.html
+- concept-b-v44-ko.html
+- concept-b-v44.html
+- concept-b-v45-ko.html
+- concept-b-v45.html
+- concept-b-v451-ko.html
+- concept-b-v451.html
+- concept-b-v452-ko.html
+- concept-b-v452.html
+- concept-b-v46-ko.html
+- concept-b-v46.html
+- concept-b-v461-ko.html
+- concept-b-v461.html
+- concept-b-v462-ko.html
+- concept-b-v462.html
+- concept-b-v463-ko.html
+- concept-b-v463.html
+- concept-b-v464-ko.html
+- concept-b-v464.html
+- concept-b-v466-ko.html
+- concept-b-v466.html
+- concept-b-v467-ko.html
+- concept-b-v467.html
+- concept-b.html
+- concept-c-ko.html
+- concept-c.html
+- concept-d-ko.html
+- concept-d.html
+- css/concept-b-v4.css
+- css/concept-b-v41.css
+- css/concept-b-v43.css
+- css/concept-b-v431.css
+- css/concept-b-v44.css
+- css/concept-b-v45.css
+- css/concept-b-v451.css
+- css/concept-b-v452.css
+- images/.gitkeep
+- images/Background.png
+- images/IMG_4708.jpeg
+- images/IMG_4713.jpeg
+- images/IMG_4716.jpeg
+- images/IMG_4803.jpeg
+- images/NouvelleDental (1)-min.jpg
+- images/NouvelleDental (10)-min.jpg
+- images/NouvelleDental (2)-min.jpg
+- images/NouvelleDental (3)-min.jpg
+- images/NouvelleDental (4)-min.jpg
+- images/NouvelleDental (5)-min.jpg
+- images/NouvelleDental (6)-min.jpg
+- images/NouvelleDental (7)-min.jpg
+- images/NouvelleDental (8)-min.jpg
+- images/NouvelleDental (9)-min.jpg
+- images/brand/logo-horizontal.svg
+- images/brand/tooth-white.svg
+- images/brand/tooth.svg
+- images/dmd.PNG
+- images/dmd2.PNG
+- images/favicon.png
+- images/google-g.svg
+- images/icon1.png
+- images/icon2.png
+- images/icon3.png
+- images/logo.png
+- images/nouvelle-favicon.svg
+- images/smallLogo.png
+- js/concept-b-v4.js
+- js/concept-b-v42.js
+- js/concept-b-v464.js
+- styles.css
+- ui-v2.css

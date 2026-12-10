@@ -1,7 +1,0 @@
-/* B4.3: explicit section palette, shared across languages. */
-body,header,.hero,#about,.credentials,#patients,.faq{background:var(--ivory)}
-.practice-bar,#services,#gallery,#contact{background:var(--porcelain)}
-.top,footer{background:var(--navy)}
-.tile,.appointment-demo{background:#fff}
-#about{padding-bottom:clamp(24px,4vw,48px)}
-.credentials{padding-top:0}

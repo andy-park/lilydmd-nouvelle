@@ -1,5 +1,0 @@
-/* B4.3.1: minimal concentric portrait frame */
-.hero{padding-bottom:32px}
-.hero-portrait{background:var(--porcelain);padding:8px;border-radius:16px;align-self:center;justify-self:center;width:min(calc(100% - 48px),536px);margin:24px 0 0}
-.hero .hero-portrait img{display:block;width:100%;height:auto;max-height:none;min-height:0;padding:0;background:transparent;border-radius:8px;object-fit:contain}
-@media(max-width:800px){.hero-portrait{grid-row:1;width:min(calc(100% - 36px),336px);margin-top:24px}.hero{padding-bottom:32px}}
