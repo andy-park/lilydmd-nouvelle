@@ -17,7 +17,7 @@ class Page(HTMLParser):
         self.scripts = []
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        if tag == "form": self.forms += 1
+        if tag in ("form", "iframe"): self.forms += 1
         if tag == "input": self.inputs.append(a)
         if tag == "script": self.scripts.append(a.get("src"))
         if tag == "html": self.lang = a.get("lang")
@@ -29,7 +29,7 @@ class Page(HTMLParser):
         if a.get("srcset"):
             self.assets.extend(x.strip().split()[0] for x in a["srcset"].split(","))
 errors = []
-for name, lang, other in [("concept-b-v41.html","en","concept-b-v41-ko.html"),("concept-b-v41-ko.html","ko","concept-b-v41.html")]:
+for name, lang, other in [("concept-b-v467.html","en","concept-b-v467-ko.html"),("concept-b-v467-ko.html","ko","concept-b-v467.html")]:
     p = Page()
     p.feed((root / name).read_text(encoding="utf-8"))
     def check(ok, message):
@@ -37,11 +37,11 @@ for name, lang, other in [("concept-b-v41.html","en","concept-b-v41-ko.html"),("
     check(p.lang == lang, "incorrect language")
     check(any("noindex" in x for x in p.robots), "missing noindex")
     check(other in p.links, "missing reciprocal language link")
-    check("demo-submit" in p.ids, "missing demo control")
+    check("appointment-preview" in p.ids, "missing demo control")
     check(p.forms == 0, "staging must not contain a submission form")
-    check(p.scripts == ["js/concept-b-v4.js"], "unexpected staging script")
+    check(p.scripts == ["js/concept-b-v42.js", "js/concept-b-v464.js"], "unexpected staging script")
     sample = [a for a in p.inputs if a.get("type", "text") not in ("radio", "checkbox")]
-    check(len(sample) == 4 and all("readonly" in a for a in sample), "sample fields must be read-only")
+    check(len(sample) == 4 and all("disabled" in a for a in p.inputs), "all preview fields must be disabled")
     check(len(p.inputs) == 7, "unexpected staging input controls")
     check(not any(v > 1 for v in Counter(p.ids).values()), "duplicate IDs")
     for href in p.links:
