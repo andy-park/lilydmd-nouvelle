@@ -108,3 +108,6 @@ html{scroll-padding-top:100px}section[id],footer[id]{scroll-margin-top:0}
 
 /* B4.9 section rhythm and minimal rating */
 #services{background:#FFFFFF}#insurance{background:#F1F5F9}#appointment{background:#FAFAF7}#patients.faq{background:#EAF1F7}#insurance .insurance-pills li{background:#EAF1F7;border-color:#C6D7E5}.service-review{text-align:center;margin-top:12px}.service-review a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 12px;color:#173650;text-decoration:none;font-size:15px;font-weight:600}.service-review a:hover{text-decoration:underline}.service-review a:focus-visible{outline:2px solid #3569BD;outline-offset:2px;border-radius:4px}.service-review .rating-star{color:#89651C;font-size:19px}.service-review .rating-arrow{font-size:16px}
+
+/* B4.9.1 branded review link */
+.service-review a{color:#3569BD;gap:7px;flex-wrap:wrap;font-size:14px;font-weight:500}.service-review .rating-star,.service-review .rating-arrow{width:17px;height:17px;flex:none;color:#3569BD}.service-review .rating-value{color:#173650;font-weight:600}.service-review .rating-label{white-space:nowrap}
