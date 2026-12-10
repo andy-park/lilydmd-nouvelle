@@ -12,7 +12,7 @@ for name,lang,other in [('index.html','en','ko/index.html'),('ko/index.html','ko
  assert any(t=='html' and a.get('lang')==lang for t,a in tags)
  assert any(t=='meta' and a.get('name')=='robots' and 'noindex,nofollow' in a.get('content','') for t,a in tags)
  assert not any(t in ('form','iframe') for t,a in tags)
- inputs=[a for t,a in tags if t=='input'];assert len(inputs)==7 and all('disabled' in a for a in inputs)
+ inputs=[a for t,a in tags if t=='input'];assert len(inputs)==5 and all('disabled' in a for a in inputs)
  assert all('disabled' in a for t,a in tags if t=='button' and 'button' in a.get('class','').split())
  assert [a.get('src') for t,a in tags if t=='script']==[('' if lang=='en' else '../')+'js/site.js']
  assert any(t=='a' and a.get('href')==other for t,a in tags)
